@@ -12,7 +12,6 @@ Allt här är byggt med nyfikenhet och AI som kodpartner. Om jag kan, kan du.
 
 **Verktyg för småföretagare**
 - [tillvaxtkalkylator](https://github.com/jenny-creates/tillvaxtkalkylator): vad en ny kund får kosta, när en kampanj går ihop och hur många leads du behöver.
-- [hitta-din-redovisningsbyr-](https://github.com/jenny-creates/hitta-din-redovisningsbyr-): hitta en redovisningsbyrå i Sverige.
 
 ## Det jag brinner för
 
